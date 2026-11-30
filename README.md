@@ -59,4 +59,6 @@ zapojení žáků se speciálními vzdělávacími potřebami.
 
 **Dokument ke zobrazení:**
 
-[Metodický list a pracovní list – VEX GO (PDF)](./VEX_GO_Zivotni_cyklus_zaby.pdf)
+
+[Metodický list a pracovní list – VEX GO (PDF)](./VEX_GO_Zivotni_cyklus_zaby%20P.Těšitelová.pdf)
+
